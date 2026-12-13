@@ -1,0 +1,2199 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]{display:none!important}</style><title>Daggerheart Quick Reference</title></head><body>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Inter:wght@400;500;600&family=DM+Mono:wght@500&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20,300,0,0&display=block">
+<style>
+
+/* ── Tokens ─────────────────────────────────────────────────────── */
+:root {
+  --bg:        #13161a;
+  --surf:      #1b2028;
+  --surf-2:    #222b36;
+  --surf-3:    #2a3544;
+  --bdr:       rgba(255,255,255,.06);
+  --bdr-med:   rgba(255,255,255,.12);
+  --fg:        #ccd4de;
+  --fg-2:      #7c8ea2;
+  --fg-3:      #4a5a6a;
+
+  --hope:         #4e8fc4;
+  --hope-bg:      rgba(78,143,196,.10);
+  --hope-bdr:     rgba(78,143,196,.22);
+  --hope-text:    #8ec4f0;
+
+  --fear:         #b8503a;
+  --fear-bg:      rgba(184,80,58,.10);
+  --fear-bdr:     rgba(184,80,58,.22);
+  --fear-text:    #e08070;
+
+  --gm:           #c8883a;
+  --gm-bg:        rgba(200,136,58,.10);
+  --gm-bdr:       rgba(200,136,58,.22);
+  --gm-text:      #e8b060;
+
+  --crit:         #8860c8;
+  --crit-bg:      rgba(136,96,200,.10);
+  --crit-bdr:     rgba(136,96,200,.22);
+  --crit-text:    #b898e8;
+
+  --gold-text:    #caa860;
+  --gold-bg:      rgba(168,140,74,.10);
+  --gold-bdr:     rgba(168,140,74,.22);
+
+  --ok-bg:        rgba(58,132,100,.10);
+  --ok-bdr:       rgba(58,132,100,.22);
+  --ok-text:      #68c49a;
+
+  --hit-bg:       rgba(202,168,96,.36);
+
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg:       #eff1f5;
+    --surf:     #ffffff;
+    --surf-2:   #f4f6f9;
+    --surf-3:   #e8ecf1;
+    --bdr:      rgba(0,0,0,.07);
+    --bdr-med:  rgba(0,0,0,.13);
+    --fg:       #1c2633;
+    --fg-2:     #4e6078;
+    --fg-3:     #8a9bac;
+    --hope:         #2563a0;
+    --hope-bg:      rgba(37,99,160,.07);
+    --hope-bdr:     rgba(37,99,160,.18);
+    --hope-text:    #1e5a96;
+    --fear:         #a0341e;
+    --fear-bg:      rgba(160,52,30,.07);
+    --fear-bdr:     rgba(160,52,30,.18);
+    --fear-text:    #963020;
+    --gm:           #96600a;
+    --gm-bg:        rgba(150,96,10,.07);
+    --gm-bdr:       rgba(150,96,10,.18);
+    --gm-text:      #8c5808;
+    --crit:         #6040a8;
+    --crit-bg:      rgba(96,64,168,.07);
+    --crit-bdr:     rgba(96,64,168,.18);
+    --crit-text:    #5838a0;
+    --gold-text:    #7a5c1c;
+    --gold-bg:      rgba(122,92,28,.07);
+    --gold-bdr:     rgba(122,92,28,.18);
+    --ok-bg:        rgba(30,100,72,.07);
+    --ok-bdr:       rgba(30,100,72,.18);
+    --ok-text:      #1a5c40;
+    --hit-bg:       rgba(214,160,40,.34);
+    color-scheme: light;
+  }
+}
+
+:root[data-theme="light"] {
+  --bg:       #eff1f5;
+  --surf:     #ffffff;
+  --surf-2:   #f4f6f9;
+  --surf-3:   #e8ecf1;
+  --bdr:      rgba(0,0,0,.07);
+  --bdr-med:  rgba(0,0,0,.13);
+  --fg:       #1c2633;
+  --fg-2:     #4e6078;
+  --fg-3:     #8a9bac;
+  --hope:         #2563a0;
+  --hope-bg:      rgba(37,99,160,.07);
+  --hope-bdr:     rgba(37,99,160,.18);
+  --hope-text:    #1e5a96;
+  --fear:         #a0341e;
+  --fear-bg:      rgba(160,52,30,.07);
+  --fear-bdr:     rgba(160,52,30,.18);
+  --fear-text:    #963020;
+  --gm:           #96600a;
+  --gm-bg:        rgba(150,96,10,.07);
+  --gm-bdr:       rgba(150,96,10,.18);
+  --gm-text:      #8c5808;
+  --crit:         #6040a8;
+  --crit-bg:      rgba(96,64,168,.07);
+  --crit-bdr:     rgba(96,64,168,.18);
+  --crit-text:    #5838a0;
+  --gold-text:    #7a5c1c;
+  --gold-bg:      rgba(122,92,28,.07);
+  --gold-bdr:     rgba(122,92,28,.18);
+  --ok-bg:        rgba(30,100,72,.07);
+  --ok-bdr:       rgba(30,100,72,.18);
+  --ok-text:      #1a5c40;
+  --hit-bg:       rgba(214,160,40,.34);
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* The artifact host adds this too; keeping it here means search also works if the file is opened on its own. */
+[hidden] { display: none !important; }
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  min-height: 100vh;
+  padding: 1.25rem 1rem 3rem;
+}
+
+/* ── Page header ─────────────────────────────────────────────── */
+.page-hdr {
+  max-width: 760px;
+  margin: 0 auto .75rem;
+  display: flex;
+  align-items: baseline;
+  gap: .75rem;
+  flex-wrap: wrap;
+}
+
+.page-title {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  color: var(--gold-text);
+}
+
+.page-sub {
+  font-size: 12px;
+  color: var(--fg-3);
+  letter-spacing: .03em;
+}
+
+/* ── Tabs ────────────────────────────────────────────────────── */
+.tabs-wrap {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.tab-nav {
+  display: flex;
+  gap: 3px;
+  margin-bottom: -1px;
+  position: relative;
+  z-index: 1;
+  /* Eight tabs need ~630px; below that the bar scrolls sideways inside itself instead of widening the page. */
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.tab-nav::-webkit-scrollbar { display: none; }
+
+.tab-btn {
+  flex: 1;
+  padding: .55rem .75rem;
+  background: var(--surf-2);
+  border: 1px solid var(--bdr);
+  border-bottom: 1px solid transparent;
+  border-radius: 6px 6px 0 0;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--fg-2);
+  cursor: pointer;
+  transition: background .12s, color .12s;
+  letter-spacing: .01em;
+}
+
+.tab-btn:hover:not(.active) {
+  background: var(--surf-3);
+  color: var(--fg);
+}
+
+.tab-btn.active {
+  background: var(--surf);
+  color: var(--fg);
+  border-color: var(--bdr-med);
+  border-bottom-color: var(--surf);
+}
+
+/* Drawn inside the button so the scrolling tab bar doesn't clip the keyboard focus ring */
+.tab-btn:focus-visible { outline: 2px solid var(--gold-text); outline-offset: -2px; }
+
+.tab-panel {
+  display: none;
+  background: var(--surf);
+  border: 1px solid var(--bdr-med);
+  border-radius: 0 0 10px 10px;
+  padding: 1.5rem 1.25rem 1.75rem;
+}
+
+.tab-panel.active { display: block; }
+
+/* ── Card title ──────────────────────────────────────────────── */
+.card-title {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: .03em;
+  color: var(--fg);
+  margin-bottom: 1.25rem;
+  padding-bottom: .625rem;
+  border-bottom: 1px solid var(--bdr);
+}
+
+/* ── Steps row ───────────────────────────────────────────────── */
+.steps {
+  display: flex;
+  background: var(--surf-2);
+  border: 1px solid var(--bdr-med);
+  border-radius: 7px;
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+}
+
+.step {
+  flex: 1;
+  padding: .75rem .875rem;
+  min-width: 0;
+}
+
+.step + .step { border-left: 1px solid var(--bdr); }
+
+.step-n {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--fg-3);
+  margin-bottom: 4px;
+  letter-spacing: .08em;
+}
+
+.step-body {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--fg);
+  line-height: 1.45;
+}
+
+.dice {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  color: var(--gold-text);
+  background: var(--gold-bg);
+  border: 1px solid var(--gold-bdr);
+  border-radius: 3px;
+  padding: 0 4px;
+}
+
+/* ── Outcome grid ────────────────────────────────────────────── */
+.axes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.ax-lbl {
+  font-size: 10.5px;
+  font-weight: 600;
+  text-align: center;
+  padding: 3px 4px;
+  border-radius: 4px;
+}
+
+.ax-hope {
+  color: var(--hope-text);
+  background: var(--hope-bg);
+  border: 1px solid var(--hope-bdr);
+}
+
+.ax-fear {
+  color: var(--fear-text);
+  background: var(--fear-bg);
+  border: 1px solid var(--fear-bdr);
+}
+
+.outcome-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-bottom: 1rem;
+}
+
+.oc {
+  border-radius: 6px;
+  border-left: 3px solid;
+  border-top: 1px solid;
+  border-right: 1px solid;
+  border-bottom: 1px solid;
+  padding: .875rem 1rem;
+}
+
+.oc-sh {
+  background: var(--hope-bg);
+  border-color: var(--hope-bdr);
+  border-left-color: var(--hope);
+}
+.oc-sf {
+  background: var(--ok-bg);
+  border-color: var(--ok-bdr);
+  border-left-color: #3a8464;
+}
+.oc-fh {
+  background: var(--gm-bg);
+  border-color: var(--gm-bdr);
+  border-left-color: var(--gm);
+}
+.oc-ff {
+  background: var(--fear-bg);
+  border-color: var(--fear-bdr);
+  border-left-color: var(--fear);
+}
+
+.oc-eyebrow {
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+
+.oc-sh .oc-eyebrow { color: var(--hope-text); }
+.oc-sf .oc-eyebrow { color: var(--ok-text); }
+.oc-fh .oc-eyebrow { color: var(--gm-text); }
+.oc-ff .oc-eyebrow { color: var(--fear-text); }
+
+.oc-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--fg);
+  margin-bottom: 5px;
+  text-wrap: balance;
+}
+
+.oc-desc {
+  font-size: 12px;
+  color: var(--fg-2);
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 10.5px;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 4px;
+  border: 1px solid;
+  white-space: nowrap;
+}
+
+.b-hope { background: var(--hope-bg); color: var(--hope-text); border-color: var(--hope-bdr); }
+.b-fear { background: var(--fear-bg); color: var(--fear-text); border-color: var(--fear-bdr); }
+.b-gm   { background: var(--gm-bg);   color: var(--gm-text);   border-color: var(--gm-bdr); }
+
+/* ── Critical success ────────────────────────────────────────── */
+.crit-box {
+  background: var(--crit-bg);
+  border: 1px solid var(--crit-bdr);
+  border-left: 3px solid var(--crit);
+  border-radius: 6px;
+  padding: .875rem 1rem;
+  margin-bottom: 1.25rem;
+  display: flex;
+  gap: .75rem;
+  align-items: flex-start;
+}
+
+.crit-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--crit-text);
+  white-space: nowrap;
+  padding-top: 1px;
+}
+
+.crit-body {
+  font-size: 12.5px;
+  color: var(--fg-2);
+  line-height: 1.55;
+}
+
+/* ── Economy panels ──────────────────────────────────────────── */
+.econ-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.ep {
+  border: 1px solid var(--bdr-med);
+  border-radius: 6px;
+  padding: .875rem 1rem;
+  background: var(--surf-2);
+}
+
+.ep-head {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  margin-bottom: 9px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--bdr);
+}
+
+.ep-hope .ep-head { color: var(--hope-text); }
+.ep-gm   .ep-head { color: var(--gm-text); }
+
+.ep-item {
+  font-size: 12px;
+  color: var(--fg-2);
+  padding: 4px 0;
+  line-height: 1.45;
+  border-bottom: 1px solid var(--bdr);
+}
+
+.ep-item:last-child { border-bottom: none; padding-bottom: 0; }
+
+.ep-item strong { color: var(--fg); font-weight: 500; }
+
+/* ── Section header (shared) ─────────────────────────────────── */
+.ts-head {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--fg-3);
+  margin-bottom: 8px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--bdr);
+}
+
+/* ── Distance bands ──────────────────────────────────────────── */
+.band-row {
+  display: flex;
+  gap: 0;
+  background: var(--surf-2);
+  border: 1px solid var(--bdr-med);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+}
+
+.band {
+  flex: 1;
+  padding: .5rem .5rem;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--fg-2);
+  border-right: 1px solid var(--bdr);
+}
+
+.band:last-child { border-right: none; }
+
+.band-n {
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  color: var(--fg-3);
+  margin-bottom: 3px;
+}
+
+/* ── Movement cards ──────────────────────────────────────────── */
+.move-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .875rem;
+  margin-bottom: 1.25rem;
+}
+
+.move-cards { display: flex; flex-direction: column; gap: 6px; }
+
+.move-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--surf-2);
+  border: 1px solid var(--bdr);
+  border-radius: 8px;
+  padding: 9px 12px;
+}
+
+.move-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 17px;
+}
+
+.mi-free  { background: rgba(0,232,85,.12);  color: #00E855; }
+.mi-extra { background: rgba(255,146,0,.12); color: #FF9200; }
+
+.move-body { flex: 1; min-width: 0; }
+
+.move-label {
+  font-size: 9.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  margin-bottom: 2px;
+}
+
+.ml-free  { color: #00E855; }
+.ml-extra { color: #FF9200; }
+
+.move-text { font-size: 12px; color: var(--fg-2); line-height: 1.45; }
+
+.c-vc { color: #22CCFF; font-weight: 600; }
+.c-cl { color: #00E855; font-weight: 600; }
+.c-fr { color: #FF9200; font-weight: 600; }
+
+/* ── Free action icon items ──────────────────────────────────── */
+.free-cards { display: flex; flex-direction: column; gap: 6px; }
+
+.free-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--surf-2);
+  border: 1px solid var(--bdr);
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.free-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 14px;
+  background: var(--hope-bg);
+  color: var(--hope-text);
+}
+
+.free-text { font-size: 12px; color: var(--fg-2); line-height: 1.4; }
+
+/* ── Action grid ─────────────────────────────────────────────── */
+.act-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  margin-bottom: 1.25rem;
+}
+
+.act-card {
+  background: var(--surf-2);
+  border: 1px solid var(--bdr);
+  border-radius: 8px;
+  padding: 10px 6px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.act-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  background: var(--hope-bg);
+  color: var(--hope-text);
+}
+
+.act-name { font-size: 11px; font-weight: 600; color: var(--fg); line-height: 1.3; }
+.act-sub  { font-size: 10px; color: var(--fg-3); line-height: 1.3; }
+
+/* ── Reactions ───────────────────────────────────────────────── */
+.react-text {
+  font-size: 12px;
+  color: var(--fg-2);
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.react-chip {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--surf-2);
+  border: 1px solid var(--bdr);
+  border-left: 3px solid var(--crit);
+  border-radius: 0 8px 8px 0;
+  padding: 9px 12px;
+}
+
+.react-chip-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 14px;
+  background: var(--crit-bg);
+  color: var(--crit-text);
+}
+
+.react-chip-name { font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 2px; }
+.react-chip-desc { font-size: 11px; color: var(--fg-2); line-height: 1.4; }
+
+/* ── Tag Team ────────────────────────────────────────────────── */
+.tag-box {
+  background: var(--surf-2);
+  border: 1px solid var(--bdr-med);
+  border-left: 3px solid var(--gold-text);
+  border-radius: 6px;
+  padding: .875rem 1rem;
+  margin-top: 1rem;
+}
+
+.tag-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--gold-text);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.tag-body {
+  font-size: 12px;
+  color: var(--fg-2);
+  line-height: 1.55;
+}
+
+/* ── Conditions section header ───────────────────────────────── */
+.cond-sec-head {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--fg-3);
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--bdr);
+  margin-top: 1.25rem;
+}
+
+.cond-sec-head:first-of-type { margin-top: 0; }
+
+.hb-tag {
+  display: inline-block;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  padding: 1px 5px;
+  background: var(--gold-bg);
+  color: var(--gold-text);
+  border: 1px solid var(--gold-bdr);
+  border-radius: 3px;
+  vertical-align: middle;
+  margin-left: 5px;
+}
+
+/* ── Condition cards ─────────────────────────────────────────── */
+.cond-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.cond-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--surf-2);
+  border: 1px solid var(--bdr);
+  border-left: 3px solid;
+  border-radius: 0 8px 8px 0;
+  padding: 10px 13px;
+}
+
+.cond-card.c-off { border-left-color: var(--hope); }
+.cond-card.c-hb  { border-left-color: var(--gm); }
+
+.cond-card-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 15px;
+  margin-top: 1px;
+}
+
+.ci-off { background: var(--hope-bg); color: var(--hope-text); }
+.ci-hb  { background: var(--gm-bg);   color: var(--gm-text); }
+
+.cond-card-body { flex: 1; min-width: 0; }
+
+.cond-card-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--fg);
+  margin-bottom: 3px;
+}
+
+.cond-card-desc {
+  font-size: 12px;
+  color: var(--fg-2);
+  line-height: 1.55;
+}
+
+.cond-stages { margin-top: 6px; display: flex; flex-direction: column; gap: 4px; }
+
+.cond-stage-row { display: flex; gap: 8px; align-items: baseline; }
+
+.cond-stage-n {
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--gm-text);
+  flex-shrink: 0;
+  width: 48px;
+}
+
+.cond-stage-t { font-size: 11px; color: var(--fg-2); line-height: 1.45; }
+.cond-stage-t strong { color: var(--fg); font-weight: 600; }
+
+/* ── Damage thresholds ───────────────────────────────────────── */
+.dmg-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.dmg-card {
+  border-radius: 6px;
+  border-left: 3px solid;
+  border-top: 1px solid;
+  border-right: 1px solid;
+  border-bottom: 1px solid;
+  padding: .75rem .875rem;
+}
+
+.dmg-minor  { background: var(--ok-bg);   border-color: var(--ok-bdr);   border-left-color: #3a8464; }
+.dmg-major  { background: var(--gm-bg);   border-color: var(--gm-bdr);   border-left-color: var(--gm); }
+.dmg-severe { background: var(--fear-bg); border-color: var(--fear-bdr); border-left-color: var(--fear); }
+
+.dmg-eyebrow {
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+
+.dmg-minor  .dmg-eyebrow { color: var(--ok-text); }
+.dmg-major  .dmg-eyebrow { color: var(--gm-text); }
+.dmg-severe .dmg-eyebrow { color: var(--fear-text); }
+
+.dmg-cond { font-size: 11px; color: var(--fg-2); line-height: 1.4; margin-bottom: 8px; }
+
+.dmg-hp { font-size: 22px; font-weight: 600; color: var(--fg); }
+.dmg-hp span { font-size: 11px; font-weight: 500; color: var(--fg-3); margin-left: 3px; }
+
+.dmg-note { font-size: 11.5px; color: var(--fg-3); line-height: 1.5; }
+
+/* ── Death moves ──────────────────────────────────────────────── */
+.death-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.death-card {
+  border-radius: 6px;
+  border-left: 3px solid;
+  border-top: 1px solid;
+  border-right: 1px solid;
+  border-bottom: 1px solid;
+  padding: .875rem 1rem;
+}
+
+.death-blaze { background: var(--fear-bg); border-color: var(--fear-bdr); border-left-color: var(--fear); }
+.death-avoid { background: var(--gm-bg);   border-color: var(--gm-bdr);   border-left-color: var(--gm); }
+.death-risk  { background: var(--crit-bg); border-color: var(--crit-bdr); border-left-color: var(--crit); }
+
+.death-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.death-icon { font-size: 16px; }
+.death-name { font-size: 12.5px; font-weight: 600; }
+
+.death-blaze .death-icon, .death-blaze .death-name { color: var(--fear-text); }
+.death-avoid .death-icon, .death-avoid .death-name { color: var(--gm-text); }
+.death-risk  .death-icon, .death-risk  .death-name { color: var(--crit-text); }
+
+.death-text { font-size: 11.5px; color: var(--fg-2); line-height: 1.55; }
+
+/* ── Info box (Evasion / Armor) ──────────────────────────────── */
+.info-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--surf-2);
+  border: 1px solid var(--bdr-med);
+  border-radius: 8px;
+  padding: .875rem 1rem;
+}
+
+.info-box-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 17px;
+  background: var(--hope-bg);
+  color: var(--hope-text);
+}
+
+.info-box-text { font-size: 12px; color: var(--fg-2); line-height: 1.55; }
+
+/* ── Highlight row (Massive / Direct damage) ─────────────────── */
+.hl-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 1.25rem;
+}
+
+.hl-card {
+  background: var(--surf-2);
+  border: 1px solid var(--bdr);
+  border-radius: 8px;
+  padding: .75rem .875rem;
+}
+
+.hl-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.hl-icon { font-size: 16px; color: var(--fear-text); }
+.hl-name { font-size: 12.5px; font-weight: 600; color: var(--fg); }
+.hl-text { font-size: 11.5px; color: var(--fg-2); line-height: 1.5; }
+
+.free-text strong { color: var(--fg); font-weight: 600; }
+
+/* ── Hope & Fear panels ──────────────────────────────────────── */
+.hf-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.hf-card {
+  border-radius: 8px;
+  border: 1px solid;
+  padding: 1rem 1.125rem;
+  background: var(--surf-2);
+}
+
+.hf-hope { border-color: var(--hope-bdr); }
+.hf-fear { border-color: var(--fear-bdr); }
+
+.hf-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 11px;
+}
+
+.hf-name {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .02em;
+}
+
+.hf-hope .hf-name { color: var(--hope-text); }
+.hf-fear .hf-name { color: var(--fear-text); }
+
+.hf-name .mso { font-size: 16px; }
+
+.hf-cap {
+  font-size: 9.5px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 4px;
+  letter-spacing: .03em;
+  white-space: nowrap;
+}
+
+.hf-hope .hf-cap { background: var(--hope-bg); color: var(--hope-text); border: 1px solid var(--hope-bdr); }
+.hf-fear .hf-cap { background: var(--fear-bg); color: var(--fear-text); border: 1px solid var(--fear-bdr); }
+
+.hf-sub {
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--fg-3);
+  margin-bottom: 5px;
+}
+
+.hf-sub-spend { margin-top: 12px; }
+
+.hf-text { font-size: 11.5px; color: var(--fg-2); line-height: 1.55; }
+
+.hf-list { display: flex; flex-direction: column; }
+
+.hf-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 12px;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--bdr);
+}
+
+.hf-list-item:last-child { border-bottom: none; padding-bottom: 0; }
+.hf-list-item span:first-child { color: var(--fg-2); }
+.hf-list-item span:last-child {
+  color: var(--fg);
+  font-weight: 600;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  flex-shrink: 0;
+}
+
+/* ── Rest cards ───────────────────────────────────────────────── */
+.rest-note { font-size: 12px; color: var(--fg-2); line-height: 1.6; margin-bottom: 1.25rem; }
+
+.rest-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 1.25rem;
+}
+
+.rest-card {
+  background: var(--surf-2);
+  border: 1px solid var(--bdr-med);
+  border-radius: 8px;
+  padding: .875rem 1rem;
+}
+
+.rest-card.rest-hb { border-color: var(--gold-bdr); }
+
+.rest-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.rest-name {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--fg);
+}
+
+.rest-pick {
+  font-size: 9.5px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 4px;
+  letter-spacing: .03em;
+  white-space: nowrap;
+  background: var(--hope-bg);
+  color: var(--hope-text);
+  border: 1px solid var(--hope-bdr);
+}
+
+.rest-card.rest-hb .rest-pick {
+  background: var(--gold-bg);
+  color: var(--gold-text);
+  border: 1px solid var(--gold-bdr);
+}
+
+.rest-list { display: flex; flex-direction: column; gap: 8px; }
+
+.rest-item-name { font-size: 12px; font-weight: 600; color: var(--fg); margin-bottom: 1px; }
+.rest-item-desc { font-size: 11px; color: var(--fg-2); line-height: 1.4; }
+
+.rest-hb-tag { margin-top: 10px; }
+
+.rest-footnote { font-size: 11.5px; color: var(--fg-3); line-height: 1.5; }
+
+/* ── Material Symbols ────────────────────────────────────────── */
+.mso {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 17px;
+  line-height: 1;
+  display: inline-block;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 20;
+  user-select: none;
+}
+
+/* ── Search ──────────────────────────────────────────────────── */
+.search-wrap {
+  max-width: 760px;
+  margin: 0 auto 1rem;
+}
+
+.filter-wrap { position: relative; }
+
+.filter-wrap > .mso {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: var(--fg-3);
+  pointer-events: none;
+}
+
+.filter-input {
+  width: 100%;
+  -webkit-appearance: none;
+  appearance: none;
+  background: var(--surf-2);
+  border: 1px solid var(--bdr-med);
+  border-radius: 8px;
+  padding: .65rem 2.4rem;
+  color: var(--fg);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: 13.5px;
+}
+
+.filter-input::placeholder { color: var(--fg-3); }
+.filter-input:focus { outline: none; border-color: var(--gold-bdr); }
+
+/* iOS zooms the page when a field under 16px takes focus */
+@media (pointer: coarse) { .filter-input { font-size: 16px; } }
+
+.filter-clear {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  color: var(--fg-3);
+  cursor: pointer;
+}
+
+.filter-clear:hover { color: var(--fg); background: var(--surf-3); }
+.filter-clear:focus-visible { outline: 2px solid var(--gold-bdr); }
+.filter-clear .mso { font-size: 18px; }
+
+.filter-status {
+  font-size: 11.5px;
+  letter-spacing: .01em;
+  color: var(--fg-3);
+  padding: .5rem .125rem 0;
+}
+
+.empty-note {
+  font-size: 12.5px;
+  color: var(--fg-3);
+  padding: 2rem 0;
+  text-align: center;
+}
+
+/* While a search is active the tab bar steps aside and every tab with a hit
+   is shown as its own full card, in tab order, under the search box. */
+.tabs-wrap.is-searching .tab-nav { display: none; }
+
+.tabs-wrap.is-searching .tab-panel {
+  display: block;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+/* Matched words get a plain foreground too, so they stay readable inside dim headings and labels */
+::highlight(rq-hit) { background-color: var(--hit-bg); color: var(--fg); }
+
+/* ── Responsive ──────────────────────────────────────────────── */
+/* ── Beast Feast ──────────────────────────────────────────────── */
+.bf-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; margin-bottom: 1.25rem; }
+.bf-step-card { border-radius: 6px; border-left: 3px solid; border-top: 1px solid; border-right: 1px solid; border-bottom: 1px solid; padding: .75rem .875rem; }
+.bf-step-head { display: flex; align-items: center; gap: 7px; margin-bottom: 5px; }
+.bf-step-icon { font-size: 15px; }
+.bf-step-name { font-size: 12.5px; font-weight: 600; }
+.bf-step-text { font-size: 11.5px; color: var(--fg-2); line-height: 1.5; }
+
+.bf-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin-bottom: 1.25rem; }
+
+.bf-vocab-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; margin-bottom: 1.25rem; }
+.bf-vocab-card { border-radius: 6px; border-left: 3px solid; border-top: 1px solid; border-right: 1px solid; border-bottom: 1px solid; padding: .8rem .9rem; }
+.bf-vocab-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+.bf-vocab-name { display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; }
+.bf-vocab-name .mso { font-size: 15px; }
+.bf-vocab-cat { font-size: 9.5px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--fg-3); white-space: nowrap; }
+.bf-tier-row { font-size: 11.5px; color: var(--fg-2); line-height: 1.6; margin-top: 4px; }
+.bf-tier-row strong { color: var(--fg); font-weight: 500; }
+
+@media (max-width: 540px) {
+  .steps { flex-direction: column; }
+  .step + .step { border-left: none; border-top: 1px solid var(--bdr); }
+  .axes, .outcome-grid, .econ-row { grid-template-columns: 1fr; }
+  .move-cols { grid-template-columns: 1fr; }
+  .dmg-grid { grid-template-columns: 1fr; }
+  .hl-row { grid-template-columns: 1fr; }
+  .hf-row { grid-template-columns: 1fr; }
+  .rest-grid { grid-template-columns: 1fr; }
+  .death-grid { grid-template-columns: 1fr; }
+  .act-grid { grid-template-columns: repeat(3, 1fr); }
+  .tab-btn { font-size: 12px; padding: .5rem .5rem; }
+}
+
+@media (max-width: 400px) {
+  body { padding: 1rem .75rem 2.5rem; }
+  .tab-panel { padding: 1.25rem .875rem 1.5rem; }
+  .band-row { flex-wrap: wrap; }
+  .band { min-width: 80px; }
+  .act-grid { grid-template-columns: repeat(2, 1fr); }
+}
+</style>
+
+<!-- ── Page ──────────────────────────────────────────────────── -->
+<div class="page-hdr">
+  <span class="page-title">Daggerheart</span>
+  <span class="page-sub">Quick Reference · Beast Feast Campaign</span>
+</div>
+
+<div class="search-wrap" role="search">
+  <div class="filter-wrap">
+    <span class="mso" aria-hidden="true">search</span>
+    <input class="filter-input" id="filter" type="text" inputmode="search" enterkeyhint="search"
+           autocomplete="off" autocapitalize="off" spellcheck="false"
+           placeholder="Search the rules…" aria-label="Search the rules">
+    <button class="filter-clear" id="filter-clear" type="button" aria-label="Clear search" hidden>
+      <span class="mso" aria-hidden="true">close</span>
+    </button>
+  </div>
+  <div class="filter-status" id="filter-status" role="status" aria-live="polite" hidden></div>
+</div>
+
+<div class="tabs-wrap">
+
+  <div class="tab-nav">
+    <button class="tab-btn active" data-tab="action">Action Roll</button>
+    <button class="tab-btn" data-tab="turn">Your Turn</button>
+    <button class="tab-btn" data-tab="conditions">Conditions</button>
+    <button class="tab-btn" data-tab="damage">Damage, Armor &amp; Stress</button>
+    <button class="tab-btn" data-tab="hopefear">Hope &amp; Fear</button>
+    <button class="tab-btn" data-tab="rest">Rest &amp; Recovery</button>
+    <button class="tab-btn" data-tab="beastfeast">Beast Feast</button>
+    <button class="tab-btn" data-tab="death">Death Moves</button>
+  </div>
+
+  <div class="empty-note" id="empty-note" hidden>No rules match that search. Try fewer or shorter words.</div>
+
+  <!-- ══ ACTION ROLL ══════════════════════════════════════════ -->
+  <div class="tab-panel active" id="tab-action">
+    <div class="card-title">Action Roll</div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-n">01</div>
+        <div class="step-body">Roll <span class="dice">2d12</span><br>Hope die + Fear die</div>
+      </div>
+      <div class="step">
+        <div class="step-n">02</div>
+        <div class="step-body">Add your<br>trait modifier</div>
+      </div>
+      <div class="step">
+        <div class="step-n">03</div>
+        <div class="step-body">Compare total<br>to Difficulty</div>
+      </div>
+      <div class="step">
+        <div class="step-n">04</div>
+        <div class="step-body">Check which<br>die is higher</div>
+      </div>
+    </div>
+
+    <div class="axes">
+      <div class="ax-lbl ax-hope">◈ Hope die ≥ Fear die</div>
+      <div class="ax-lbl ax-fear">◉ Fear die &gt; Hope die</div>
+    </div>
+
+    <div class="outcome-grid">
+      <div class="oc oc-sh">
+        <div class="oc-eyebrow">Roll ≥ Difficulty</div>
+        <div class="oc-name">Success with Hope</div>
+        <div class="oc-desc">You succeed as intended, with no complications.</div>
+        <div class="badges">
+          <span class="badge b-hope">+1 Hope token</span>
+        </div>
+      </div>
+
+      <div class="oc oc-sf">
+        <div class="oc-eyebrow">Roll ≥ Difficulty</div>
+        <div class="oc-name">Success with Fear</div>
+        <div class="oc-desc">You succeed, but with a complication, cost, or unexpected twist.</div>
+        <div class="badges">
+          <span class="badge b-gm">GM gains Fear · GM acts</span>
+        </div>
+      </div>
+
+      <div class="oc oc-fh">
+        <div class="oc-eyebrow">Roll &lt; Difficulty</div>
+        <div class="oc-name">Failure with Hope</div>
+        <div class="oc-desc">You fail or face a setback. GM acts, but something goes in your favor.</div>
+        <div class="badges">
+          <span class="badge b-hope">+1 Hope token</span>
+          <span class="badge b-gm">GM acts</span>
+        </div>
+      </div>
+
+      <div class="oc oc-ff">
+        <div class="oc-eyebrow">Roll &lt; Difficulty</div>
+        <div class="oc-name">Failure with Fear</div>
+        <div class="oc-desc">You fail. Something goes wrong and the situation worsens.</div>
+        <div class="badges">
+          <span class="badge b-fear">GM gains Fear · GM acts</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="crit-box">
+      <div class="crit-label">✦ Critical</div>
+      <div class="crit-body"><strong style="color:var(--crit-text)">Both dice show the same number.</strong> Always a success, even if your total is below the Difficulty. Gain a Hope and clear a Stress. On an attack roll, you also deal extra damage.</div>
+    </div>
+
+    <div class="econ-row">
+      <div class="ep ep-hope">
+        <div class="ep-head">◈ Hope Economy: Players</div>
+        <div class="ep-item"><strong>Gain:</strong> Roll with Hope (success or failure)</div>
+        <div class="ep-item"><strong>Spend:</strong> Help an ally, Tag Team, Hope features</div>
+        <div class="ep-item"><strong>Cap:</strong> 6, held per character</div>
+      </div>
+      <div class="ep ep-gm">
+        <div class="ep-head">◉ Fear Economy: GM</div>
+        <div class="ep-item"><strong>Gain:</strong> Any PC rolls with Fear</div>
+        <div class="ep-item"><strong>Spend:</strong> Extra GM move, Fear features, Experience</div>
+        <div class="ep-item"><strong>Cap:</strong> 12, shared pool</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ YOUR TURN ════════════════════════════════════════════ -->
+  <div class="tab-panel" id="tab-turn">
+    <div class="card-title">Your Turn</div>
+
+    <!-- Distance Bands -->
+    <div style="margin-bottom:1.25rem;">
+      <div class="ts-head">Distance Bands</div>
+      <div class="band-row">
+        <div class="band">
+          <div class="band-n">1</div>Melee
+        </div>
+        <div class="band" style="color:#22CCFF">
+          <div class="band-n" style="color:rgba(34,204,255,.55)">2</div>Very Close
+        </div>
+        <div class="band" style="color:#00E855">
+          <div class="band-n" style="color:rgba(0,232,85,.55)">3</div>Close
+        </div>
+        <div class="band" style="color:#FF9200">
+          <div class="band-n" style="color:rgba(255,146,0,.55)">4</div>Far
+        </div>
+        <div class="band">
+          <div class="band-n">5</div>Very Far
+        </div>
+      </div>
+    </div>
+
+    <!-- Movement + Free Actions (two columns) -->
+    <div class="move-cols">
+      <div>
+        <div class="ts-head">Movement</div>
+        <div class="move-cards">
+          <div class="move-card">
+            <div class="move-icon mi-free"><span class="mso">directions_walk</span></div>
+            <div class="move-body">
+              <div class="move-label ml-free">Bundled</div>
+              <div class="move-text">Move up to <span class="c-cl">Close</span> range as part of an action roll you're already making, with no extra roll</div>
+            </div>
+          </div>
+          <div class="move-card">
+            <div class="move-icon mi-extra"><span class="mso">directions_run</span></div>
+            <div class="move-body">
+              <div class="move-label ml-extra">On its own</div>
+              <div class="move-text">Moving farther than Close, or moving alone, needs an Agility Roll; GM sets the Difficulty</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="ts-head">Free Actions</div>
+        <div class="free-cards">
+          <div class="free-item">
+            <div class="free-icon"><span class="mso">campaign</span></div>
+            <div class="free-text">Speak a few words or shout a warning</div>
+          </div>
+          <div class="free-item">
+            <div class="free-icon"><span class="mso">inventory_2</span></div>
+            <div class="free-text">Drop a held object or draw/stow a weapon (once per turn)</div>
+          </div>
+          <div class="free-item">
+            <div class="free-icon"><span class="mso">sensor_door</span></div>
+            <div class="free-text">Open an unlocked door</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Your Action -->
+    <div style="margin-bottom:1.25rem;">
+      <div class="ts-head">Your Action</div>
+      <div class="act-grid">
+        <div class="act-card">
+          <div class="act-icon"><span class="mso">swords</span></div>
+          <div class="act-name">Attack</div>
+          <div class="act-sub">Deal damage on a hit</div>
+        </div>
+        <div class="act-card">
+          <div class="act-icon"><span class="mso">auto_awesome</span></div>
+          <div class="act-name">Use ability</div>
+          <div class="act-sub">Class, Domain or Item abilities</div>
+        </div>
+        <div class="act-card">
+          <div class="act-icon"><span class="mso">group</span></div>
+          <div class="act-name">Help ally</div>
+          <div class="act-sub">Give advantage on their roll</div>
+        </div>
+        <div class="act-card">
+          <div class="act-icon"><span class="mso">backpack</span></div>
+          <div class="act-name">Use item</div>
+          <div class="act-sub">Potion, Gear, Ingredient</div>
+        </div>
+        <div class="act-card">
+          <div class="act-icon"><span class="mso">auto_fix_high</span></div>
+          <div class="act-name">Improvise</div>
+          <div class="act-sub">GM sets the difficulty</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reactions -->
+    <div style="margin-bottom:0;">
+      <div class="ts-head">Reactions</div>
+      <div class="react-text">Reactions are rolled in response to a trigger, like an attack or a hazard. They work like action rolls, but generate no Hope, Fear, or GM moves, and no one can Help you on one. A critical success ignores the effect entirely, but doesn't grant Hope or clear a Stress.</div>
+      <div class="react-chip">
+        <div class="react-chip-icon"><span class="mso">bolt</span></div>
+        <div>
+          <div class="react-chip-name">Domain reactions</div>
+          <div class="react-chip-desc">Triggered abilities from your class or domain cards</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tag Team -->
+    <div class="tag-box">
+      <div class="tag-title">⚡ Tag Team Attack</div>
+      <div class="tag-body">As the initiator, spend 3 Hope to Tag Team with another PC (once per session per initiator). You both make separate action rolls, then choose one result to apply to both. On a hit, add both weapons' damage together. Rolling with Hope gives a Hope to each PC involved; rolling with Fear gives the GM a Fear for each PC involved.</div>
+    </div>
+  </div>
+
+  <!-- ══ CONDITIONS ═══════════════════════════════════════════ -->
+  <div class="tab-panel" id="tab-conditions">
+    <div class="card-title">Conditions</div>
+
+    <div class="cond-sec-head">Official Conditions</div>
+    <div class="cond-cards">
+
+      <div class="cond-card c-off">
+        <div class="cond-card-icon ci-off"><span class="mso">lock</span></div>
+        <div class="cond-card-body">
+          <div class="cond-card-name">Restrained</div>
+          <div class="cond-card-desc">When you gain the Restrained condition, you can't move until this condition is cleared, but you can still take actions from your current position.</div>
+        </div>
+      </div>
+
+      <div class="cond-card c-off">
+        <div class="cond-card-icon ci-off"><span class="mso">gpp_bad</span></div>
+        <div class="cond-card-body">
+          <div class="cond-card-name">Vulnerable</div>
+          <div class="cond-card-desc">All rolls targeting you are made with Advantage.</div>
+        </div>
+      </div>
+
+      <div class="cond-card c-off">
+        <div class="cond-card-icon ci-off"><span class="mso">visibility_off</span></div>
+        <div class="cond-card-body">
+          <div class="cond-card-name">Hidden</div>
+          <div class="cond-card-desc">While Hidden, any rolls against you have disadvantage. After an adversary moves to where they would see you, you move into their line of sight, or you make an attack, you are no longer Hidden.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="cond-sec-head">Campaign Homebrew <span class="hb-tag">Homebrew</span></div>
+    <div class="cond-cards">
+
+      <div class="cond-card c-hb">
+        <div class="cond-card-icon ci-hb"><span class="mso">hourglass_empty</span></div>
+        <div class="cond-card-body">
+          <div class="cond-card-name">Slowed</div>
+          <div class="cond-card-desc">Move 1 fewer distance band per turn (minimum Very Close).</div>
+        </div>
+      </div>
+
+      <div class="cond-card c-hb">
+        <div class="cond-card-icon ci-hb"><span class="mso">do_not_disturb_on</span></div>
+        <div class="cond-card-body">
+          <div class="cond-card-name">Blinded</div>
+          <div class="cond-card-desc">Disadvantage on all attacks beyond Melee range. You cannot detect or target Hidden creatures.</div>
+        </div>
+      </div>
+
+      <div class="cond-card c-hb">
+        <div class="cond-card-icon ci-hb"><span class="mso">sync_problem</span></div>
+        <div class="cond-card-body">
+          <div class="cond-card-name">Staggered</div>
+          <div class="cond-stages">
+            <div class="cond-stage-row">
+              <div class="cond-stage-n">Stage 1</div>
+              <div class="cond-stage-t">Gain <strong>Vulnerable</strong>. Clears when you spend any movement.</div>
+            </div>
+            <div class="cond-stage-row">
+              <div class="cond-stage-n">Stage 2</div>
+              <div class="cond-stage-t">If hit while at Stage 1 → fall <strong>Prone</strong> and gain the <strong>Restrained</strong> condition. Next movement is reduced to 0 but reduces Staggered to Stage 1.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cond-card c-hb">
+        <div class="cond-card-icon ci-hb"><span class="mso">science</span></div>
+        <div class="cond-card-body">
+          <div class="cond-card-name">Poisoned</div>
+          <div class="cond-card-desc">At the start of each of your turns, take 1 direct physical damage. Cleared by eating any meal or drinking any potion.</div>
+        </div>
+      </div>
+
+      <div class="cond-card c-hb">
+        <div class="cond-card-icon ci-hb"><span class="mso">local_fire_department</span></div>
+        <div class="cond-card-body">
+          <div class="cond-card-name">Burning</div>
+          <div class="cond-card-desc">At the start of each of your turns, take 1 direct physical damage. Cleared when an ally uses their action to put out the flames.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ DAMAGE, ARMOR & STRESS ═══════════════════════════════ -->
+  <div class="tab-panel" id="tab-damage">
+    <div class="card-title">Damage, Armor &amp; Stress</div>
+
+    <!-- Damage Thresholds -->
+    <div style="margin-bottom:1.25rem;">
+      <div class="ts-head">Damage Thresholds</div>
+      <div class="dmg-grid">
+        <div class="dmg-card dmg-minor">
+          <div class="dmg-eyebrow">Minor</div>
+          <div class="dmg-cond">Below Major threshold</div>
+          <div class="dmg-hp">1<span>HP</span></div>
+        </div>
+        <div class="dmg-card dmg-major">
+          <div class="dmg-eyebrow">Major</div>
+          <div class="dmg-cond">At or above Major</div>
+          <div class="dmg-hp">2<span>HP</span></div>
+        </div>
+        <div class="dmg-card dmg-severe">
+          <div class="dmg-eyebrow">Severe</div>
+          <div class="dmg-cond">At or above Severe</div>
+          <div class="dmg-hp">3<span>HP</span></div>
+        </div>
+      </div>
+      <div class="dmg-note">Thresholds come from your level plus your equipped armor's Major and Severe values. Damage reduced to 0 or less marks no HP.</div>
+    </div>
+
+    <!-- Evasion -->
+    <div style="margin-bottom:1.25rem;">
+      <div class="ts-head">Evasion</div>
+      <div class="info-box">
+        <div class="info-box-icon"><span class="mso">air</span></div>
+        <div class="info-box-text">Your Evasion is the Difficulty an attack roll must meet or beat to hit you. Base Evasion comes from your class, modified by domain cards, equipment, and conditions. Attacks against adversaries instead target that adversary's Difficulty.</div>
+      </div>
+    </div>
+
+    <!-- Armor -->
+    <div style="margin-bottom:1.25rem;">
+      <div class="ts-head">Armor</div>
+      <div class="info-box">
+        <div class="info-box-icon"><span class="mso">shield</span></div>
+        <div class="info-box-text">Your Armor Score sets how many Armor Slots you have, up to a max of 12. When you'd mark HP from damage, mark one Armor Slot instead to reduce the HP marked by 1. With an Armor Score of 0, you have no slots to mark. Armor Slots can't reduce Direct Damage.</div>
+      </div>
+    </div>
+
+    <!-- Massive / Direct damage -->
+    <div class="hl-row">
+      <div class="hl-card">
+        <div class="hl-head"><span class="mso hl-icon">local_fire_department</span><div class="hl-name">Massive Damage</div></div>
+        <div class="hl-text">Damage at or above double your Severe threshold marks 4 HP instead of 3.</div>
+      </div>
+      <div class="hl-card">
+        <div class="hl-head"><span class="mso hl-icon">target</span><div class="hl-name">Direct Damage</div></div>
+        <div class="hl-text">Magic or physical damage that can't be reduced by marking an Armor Slot.</div>
+      </div>
+    </div>
+
+    <!-- Stress -->
+    <div style="margin-bottom:0;">
+      <div class="ts-head">Stress</div>
+      <div class="free-cards">
+        <div class="free-item">
+          <div class="free-icon"><span class="mso">monitor_heart</span></div>
+          <div class="free-text"><strong>Marking Stress:</strong> required by some abilities, as a GM move, or as the cost of an action roll.</div>
+        </div>
+        <div class="free-item">
+          <div class="free-icon"><span class="mso">warning</span></div>
+          <div class="free-text"><strong>Last slot:</strong> marking your final Stress makes you Vulnerable until you clear at least 1 Stress.</div>
+        </div>
+        <div class="free-item">
+          <div class="free-icon"><span class="mso">favorite</span></div>
+          <div class="free-text"><strong>Overflow:</strong> if all Stress is marked and you're forced to mark more, mark 1 HP instead.</div>
+        </div>
+        <div class="free-item">
+          <div class="free-icon"><span class="mso">bedtime</span></div>
+          <div class="free-text"><strong>Clearing:</strong> Stress clears through downtime moves.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ HOPE & FEAR ══════════════════════════════════════════ -->
+  <div class="tab-panel" id="tab-hopefear">
+    <div class="card-title">Hope &amp; Fear</div>
+
+    <div class="hf-row">
+      <div class="hf-card hf-hope">
+        <div class="hf-head">
+          <div class="hf-name"><span class="mso">star</span>Hope</div>
+          <div class="hf-cap">Max 6 · per PC</div>
+        </div>
+
+        <div class="hf-sub">Gain</div>
+        <div class="hf-text">Start with 2 at character creation. Roll with Hope on an action roll, even on a failure. A critical success always counts as rolling with Hope. Also from spells, abilities, or the Prepare downtime move (1, or 2 each if prepared with another PC).</div>
+
+        <div class="hf-sub hf-sub-spend">Spend</div>
+        <div class="hf-list">
+          <div class="hf-list-item"><span>Help an ally</span><span>1</span></div>
+          <div class="hf-list-item"><span>Utilize an Experience</span><span>1+</span></div>
+          <div class="hf-list-item"><span>Initiate a Tag Team roll</span><span>3</span></div>
+          <div class="hf-list-item"><span>Activate class Hope feature</span><span>3</span></div>
+          <div class="hf-list-item"><span>Other Hope feature (card/item)</span><span>varies</span></div>
+        </div>
+      </div>
+
+      <div class="hf-card hf-fear">
+        <div class="hf-head">
+          <div class="hf-name"><span class="mso">dangerous</span>Fear</div>
+          <div class="hf-cap">Max 12 · shared</div>
+        </div>
+
+        <div class="hf-sub">Gain</div>
+        <div class="hf-text">Start equal to the number of PCs. +1 whenever a PC rolls with Fear. +1d4 on a short rest. +1d4 plus the number of PCs on a long rest. +1d6 per PC on extended downtime. Also from certain PC abilities and adversary features.</div>
+
+        <div class="hf-sub hf-sub-spend">Spend</div>
+        <div class="hf-list">
+          <div class="hf-list-item"><span>Interrupt to make a move</span><span>1</span></div>
+          <div class="hf-list-item"><span>Additional GM move</span><span>1</span></div>
+          <div class="hf-list-item"><span>Use a Fear feature (adv./env.)</span><span>1+</span></div>
+          <div class="hf-list-item"><span>Add adversary's Experience</span><span>1</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ REST & RECOVERY ══════════════════════════════════════ -->
+  <div class="tab-panel" id="tab-rest">
+    <div class="card-title">Rest &amp; Recovery</div>
+
+    <div class="rest-note">Each PC makes two downtime moves on a rest (the same move can be chosen twice). A party can take up to 3 short rests before their next rest must be a long rest. An interrupted short rest grants no benefits; an interrupted long rest grants a short rest's benefits instead.</div>
+
+    <div class="rest-grid">
+      <div class="rest-card">
+        <div class="rest-head">
+          <div class="rest-name">Short Rest</div>
+          <div class="rest-pick">Choose 2</div>
+        </div>
+        <div class="rest-list">
+          <div><div class="rest-item-name">Tend to Wounds</div><div class="rest-item-desc">Clear 1d4 + tier HP (self or ally)</div></div>
+          <div><div class="rest-item-name">Clear Stress</div><div class="rest-item-desc">Clear 1d4 + tier Stress</div></div>
+          <div><div class="rest-item-name">Repair Armor</div><div class="rest-item-desc">Clear 1d4 + tier Armor Slots (self or ally)</div></div>
+          <div><div class="rest-item-name">Prepare</div><div class="rest-item-desc">Gain a Hope (2 each with another PC)</div></div>
+        </div>
+      </div>
+
+      <div class="rest-card">
+        <div class="rest-head">
+          <div class="rest-name">Long Rest</div>
+          <div class="rest-pick">Choose 2</div>
+        </div>
+        <div class="rest-list">
+          <div><div class="rest-item-name">Tend to All Wounds</div><div class="rest-item-desc">Clear all HP (self or ally)</div></div>
+          <div><div class="rest-item-name">Clear All Stress</div><div class="rest-item-desc">Clear all Stress</div></div>
+          <div><div class="rest-item-name">Repair All Armor</div><div class="rest-item-desc">Clear all Armor Slots (self or ally)</div></div>
+          <div><div class="rest-item-name">Prepare</div><div class="rest-item-desc">Gain a Hope (2 each with another PC)</div></div>
+          <div><div class="rest-item-name">Work on a Project</div><div class="rest-item-desc">Advance a project's Progress Countdown</div></div>
+          <div><div class="rest-item-name">Forage</div><div class="rest-item-desc">Collect a Bloom ingredient from the region (2 available per region)</div></div>
+        </div>
+      </div>
+
+      <div class="rest-card rest-hb">
+        <div class="rest-head">
+          <div class="rest-name">Extended Rest</div>
+          <div class="rest-pick">Choose 5</div>
+        </div>
+        <div class="rest-list">
+          <div><div class="rest-item-name">Tend to All Wounds</div><div class="rest-item-desc">Clear all HP (self or ally)</div></div>
+          <div><div class="rest-item-name">Clear All Stress</div><div class="rest-item-desc">Clear all Stress</div></div>
+          <div><div class="rest-item-name">Repair All Armor</div><div class="rest-item-desc">Clear all Armor Slots (self or ally)</div></div>
+          <div><div class="rest-item-name">Prepare</div><div class="rest-item-desc">Gain a Hope (2 each with another PC)</div></div>
+          <div><div class="rest-item-name">Work on a Project</div><div class="rest-item-desc">Advance a project's Progress Countdown by the number of remaining choices</div></div>
+          <div><div class="rest-item-name">Forage</div><div class="rest-item-desc">Collect a Bloom ingredient from the region (2 available per region)</div></div>
+        </div>
+        <div class="rest-hb-tag"><span class="hb-tag" style="margin-left:0;">Homebrew</span></div>
+      </div>
+    </div>
+
+    <div class="ep" style="margin-bottom:1rem;">
+      <div class="ep-head" style="color:var(--fear-text);">◉ GM Fear Recovery</div>
+      <div class="ep-item"><strong>Short Rest:</strong> GM gains 1d4 Fear.</div>
+      <div class="ep-item"><strong>Long Rest:</strong> GM gains 1d4 plus party size Fear and can advance a long-term countdown.</div>
+      <div class="ep-item"><strong>Extended Rest:</strong> GM gains 1d6 Fear per PC and can advance long-term countdowns.</div>
+    </div>
+
+    <div class="rest-footnote">Tier: 1 = level 1 · 2 = levels 2–4 · 3 = levels 5–7 · 4 = levels 8–10. Effects tied to "your next rest" refresh on either rest; effects tied to "your next long rest" only refresh on a long rest.</div>
+  </div>
+
+  <!-- ══ BEAST FEAST ══════════════════════════════════════════ -->
+  <div class="tab-panel" id="tab-beastfeast">
+    <div class="card-title">Beast Feast <span class="hb-tag">Homebrew</span></div>
+
+    <div style="margin-bottom:1.25rem;">
+      <div class="info-box">
+        <div class="info-box-icon"><span class="mso">restaurant_menu</span></div>
+        <div class="info-box-text">Turn ingredients earned through play into a dish that buffs the party until their next rest. Beast ingredients come from defeated foes; Bloom ingredients come from the region itself.</div>
+      </div>
+    </div>
+
+    <div class="ts-head">Cooking Procedure</div>
+    <div class="bf-steps">
+      <div class="bf-step-card" style="background:var(--hope-bg); border-color:var(--hope-bdr); border-left-color:var(--hope);">
+        <div class="bf-step-head" style="color:var(--hope-text);"><span class="mso bf-step-icon">shopping_basket</span><div class="bf-step-name">1. Gather Ingredients</div></div>
+        <div class="bf-step-text">Beast ingredients drop from defeated foes. Bloom ingredients come from the region, two per region, taken as the Forage choice during a Long or Extended Rest. Each Party Member can only carry so many at a time; see Carrying Capacity below.</div>
+      </div>
+      <div class="bf-step-card" style="background:var(--crit-bg); border-color:var(--crit-bdr); border-left-color:var(--crit);">
+        <div class="bf-step-head" style="color:var(--crit-text);"><span class="mso bf-step-icon">soup_kitchen</span><div class="bf-step-name">2. Compose the Dish</div></div>
+        <div class="bf-step-text">Combine one to three ingredients: one Beast with up to two Bloom, or one Bloom with up to two Beast. Smaller combinations work too.</div>
+      </div>
+      <div class="bf-step-card" style="background:var(--surf-2); border-color:var(--bdr-med); border-left-color:var(--fg-3);">
+        <div class="bf-step-head" style="color:var(--fg);"><span class="mso bf-step-icon">balance</span><div class="bf-step-name">3. Resolve Effects</div></div>
+        <div class="bf-step-text">Same-category boons or banes don't stack; keep only the higher tier. Then a boon can cancel a same-category bane from another ingredient. What survives sets the Difficulty.</div>
+      </div>
+      <div class="bf-step-card" style="background:var(--fear-bg); border-color:var(--fear-bdr); border-left-color:var(--fear);">
+        <div class="bf-step-head" style="color:var(--fear-text);"><span class="mso bf-step-icon">outdoor_grill</span><div class="bf-step-name">4. Cook the Dish</div></div>
+        <div class="bf-step-text">The Chef rolls 2d12 + Knowledge against the Difficulty. A Sous-Chef can join by spending 3 Hope, rolling a second 2d12; keep the higher roll, then add the Chef's Knowledge. Anyone else can simply help. This roll never generates Hope or Fear; it only ever resolves to Success, Failure, or Critical.</div>
+      </div>
+      <div class="bf-step-card" style="background:var(--ok-bg); border-color:var(--ok-bdr); border-left-color:var(--ok-text);">
+        <div class="bf-step-head" style="color:var(--ok-text);"><span class="mso bf-step-icon">restaurant</span><div class="bf-step-name">5. Serve It Up</div></div>
+        <div class="bf-step-text">Every ingredient's effects apply regardless of the roll's outcome.
+          <div style="margin-top:6px;"><strong style="color:var(--hope-text);">Success</strong>: servings = participants + 1.</div>
+          <div style="margin-top:3px;"><strong style="color:var(--gold-text);">Critical</strong>: servings = participants + 2.</div>
+          <div style="margin-top:3px;"><strong style="color:var(--fear-text);">Failure</strong>: servings = participants − 2, floor of 0.</div>
+        </div>
+      </div>
+    </div>
+    <div class="dmg-note" style="margin-bottom:1.25rem;">Participating in cooking (as Chef, Sous-Chef, or helper) spends all of that character's rest-move choices this rest, or 2 choices during an Extended Rest. Each helper beyond the Chef guarantees themselves a serving.</div>
+
+    <div style="margin-bottom:1.25rem;">
+      <div class="info-box">
+        <div class="info-box-icon"><span class="mso">compare_arrows</span></div>
+        <div class="info-box-text">A boon cancels a same-category bane from a different ingredient when its tier is equal or higher; neither effect appears in the dish, and neither counts toward Difficulty.</div>
+      </div>
+    </div>
+
+    <div class="bf-metrics">
+      <div class="ep">
+        <div class="ep-head">Difficulty</div>
+        <div class="ep-item"><strong>Formula:</strong> 13 + boon tiers − bane tiers</div>
+        <div class="ep-item"><strong>Base:</strong> 13 is the average of 2d12</div>
+      </div>
+      <div class="ep">
+        <div class="ep-head">Cooking Roll</div>
+        <div class="ep-item"><strong>Chef:</strong> 2d12 + Knowledge vs. Difficulty</div>
+        <div class="ep-item"><strong>Sous-Chef:</strong> adds a 2nd 2d12, keep the higher</div>
+      </div>
+      <div class="ep">
+        <div class="ep-head">Servings</div>
+        <div class="ep-item"><strong>Success:</strong> participants + 1 (+1 on a crit)</div>
+        <div class="ep-item"><strong>Failure:</strong> participants − 2 · floor of 0</div>
+      </div>
+    </div>
+
+    <div class="rest-card" style="margin-bottom:1.25rem; border-color:var(--gold-bdr);">
+      <div class="ep-head" style="color:var(--gold-text); margin-bottom:8px;">Example: Cooking in Action</div>
+      <div class="ep-item"><strong>Dish:</strong> Gumbo Cactus (Bloom) + Gulch Wolf Meat (Beast) + Harpy Wing (Beast). That's one Bloom with up to two Beast, so it's a legal combination.</div>
+      <div class="ep-item"><strong>Resolve:</strong> Gulch Wolf Meat's Sharpened Focus I (an Advantage boon, tier 1) and Harpy Wing's Clouded Mind I (an Advantage bane, tier 1) share a category at equal tier, so they cancel each other; neither appears in the finished dish. Thick Hide I and Steady Nerves I are untouched and survive.</div>
+      <div class="ep-item"><strong>Difficulty:</strong> 13 + 1 (Thick Hide) + 1 (Steady Nerves) − 0 (no banes survived) = 15.</div>
+      <div class="ep-item"><strong>Cook:</strong> The Chef (Knowledge +2) rolls 2d12: 9 and 6, for 15 + 2 = 17 against Difficulty 15. <strong style="color:var(--hope-text);">Success.</strong></div>
+      <div class="ep-item"><strong>Serve:</strong> The Chef cooked with one helper (2 participants), so 3 servings get plated. Whoever eats one gains +1 Armor Slot and +1 Evasion; the canceled Sharpened Focus/Clouded Mind pair never shows up at all. Had the roll failed instead, servings would drop to 2 − 2 = 0, but Thick Hide and Steady Nerves would still take hold regardless.</div>
+    </div>
+
+    <div class="ts-head">Carrying Capacity</div>
+    <div class="rest-card" style="margin-bottom:1.25rem;">
+      <div class="rest-list">
+        <div><div class="rest-item-name">Ingredients</div><div class="rest-item-desc">Each Party Member can carry as many ingredients as the current tier of play: Tier 1 carries 1, Tier 2 carries 2, and so on.</div></div>
+        <div><div class="rest-item-name">Servings</div><div class="rest-item-desc">Each Party Member can hold 2 servings at a time, regardless of tier. Extra servings go to someone else or go to waste. Servings don't expire on their own; eat them whenever.</div></div>
+      </div>
+    </div>
+
+    <div class="ts-head">Ingredient Composition by Power Tier</div>
+    <div class="rest-card" style="margin-bottom:.75rem;">
+      <div class="rest-list">
+        <div><div class="rest-item-name">Minor · value 1</div><div class="rest-item-desc">1 minor boon</div></div>
+        <div><div class="rest-item-name">Major · value 2</div><div class="rest-item-desc">1 major boon, or 2 minor boons</div></div>
+        <div><div class="rest-item-name">Epic · value 3</div><div class="rest-item-desc">1 epic boon, or 1 major boon + 1 minor boon</div></div>
+      </div>
+    </div>
+    <div class="dmg-note" style="margin-bottom:1.25rem;">Max 2 boon effects per ingredient. A bane is capped at 1 per ingredient, doesn't count toward that cap, and its tier is chosen independently of the ingredient's own power tier.</div>
+
+    <div style="margin-bottom:1.25rem;">
+      <div class="info-box">
+        <div class="info-box-icon"><span class="mso">biotech</span></div>
+        <div class="info-box-text">A Knowledge roll (DC 15) reveals an ingredient's boons and banes before cooking with it, or it's identified naturally the first time it's actually used in a dish.</div>
+      </div>
+    </div>
+
+    <div class="ts-head">Boons</div>
+    <div class="bf-vocab-grid">
+      <div class="bf-vocab-card" style="background:var(--ok-bg); border-color:var(--ok-bdr); border-left-color:var(--ok-text);">
+        <div class="bf-vocab-head" style="color:var(--ok-text);"><div class="bf-vocab-name"><span class="mso">center_focus_strong</span>Sharpened Focus</div><div class="bf-vocab-cat">Advantage</div></div>
+        <div class="bf-tier-row"><strong>Minor</strong>: Advantage on rolls with one named trait.</div>
+        <div class="bf-tier-row"><strong>Major</strong>: Advantage on rolls with two named traits.</div>
+        <div class="bf-tier-row"><strong>Epic</strong>: Advantage on all action rolls.</div>
+      </div>
+      <div class="bf-vocab-card" style="background:var(--ok-bg); border-color:var(--ok-bdr); border-left-color:var(--ok-text);">
+        <div class="bf-vocab-head" style="color:var(--ok-text);"><div class="bf-vocab-name"><span class="mso">trending_up</span>Honed Instincts</div><div class="bf-vocab-cat">Roll Bonus</div></div>
+        <div class="bf-tier-row"><strong>Minor</strong>: +3 to one named trait's rolls.</div>
+        <div class="bf-tier-row"><strong>Major</strong>: +3 to two named traits' rolls.</div>
+        <div class="bf-tier-row"><strong>Epic</strong>: +3 to all action rolls.</div>
+      </div>
+      <div class="bf-vocab-card" style="background:var(--ok-bg); border-color:var(--ok-bdr); border-left-color:var(--ok-text);">
+        <div class="bf-vocab-head" style="color:var(--ok-text);"><div class="bf-vocab-name"><span class="mso">shield</span>Thick Hide</div><div class="bf-vocab-cat">Armor</div></div>
+        <div class="bf-tier-row"><strong>Minor</strong>: +1 Armor Slot.</div>
+        <div class="bf-tier-row"><strong>Major</strong>: +2 Armor Slots.</div>
+        <div class="bf-tier-row"><strong>Epic</strong>: +3 Armor Slots.</div>
+      </div>
+      <div class="bf-vocab-card" style="background:var(--ok-bg); border-color:var(--ok-bdr); border-left-color:var(--ok-text);">
+        <div class="bf-vocab-head" style="color:var(--ok-text);"><div class="bf-vocab-name"><span class="mso">directions_run</span>Steady Nerves</div><div class="bf-vocab-cat">Evasion</div></div>
+        <div class="bf-tier-row"><strong>Minor</strong>: +1 Evasion.</div>
+        <div class="bf-tier-row"><strong>Major</strong>: +2 Evasion.</div>
+        <div class="bf-tier-row"><strong>Epic</strong>: +3 Evasion.</div>
+      </div>
+      <div class="bf-vocab-card" style="background:var(--ok-bg); border-color:var(--ok-bdr); border-left-color:var(--ok-text);">
+        <div class="bf-vocab-head" style="color:var(--ok-text);"><div class="bf-vocab-name"><span class="mso">psychology</span>Clear Mind</div><div class="bf-vocab-cat">Stress · Instant</div></div>
+        <div class="bf-tier-row"><strong>Minor</strong>: Clear 1 Stress.</div>
+        <div class="bf-tier-row"><strong>Major</strong>: Clear 1d4 Stress.</div>
+        <div class="bf-tier-row"><strong>Epic</strong>: Clear 1d4+2 Stress.</div>
+      </div>
+      <div class="bf-vocab-card" style="background:var(--ok-bg); border-color:var(--ok-bdr); border-left-color:var(--ok-text);">
+        <div class="bf-vocab-head" style="color:var(--ok-text);"><div class="bf-vocab-name"><span class="mso">healing</span>Mending</div><div class="bf-vocab-cat">HP · Instant</div></div>
+        <div class="bf-tier-row"><strong>Minor</strong>: Clear 1 HP.</div>
+        <div class="bf-tier-row"><strong>Major</strong>: Clear 1d4 HP.</div>
+        <div class="bf-tier-row"><strong>Epic</strong>: Clear 1d4+2 HP.</div>
+      </div>
+      <div class="bf-vocab-card" style="background:var(--ok-bg); border-color:var(--ok-bdr); border-left-color:var(--ok-text);">
+        <div class="bf-vocab-head" style="color:var(--ok-text);"><div class="bf-vocab-name"><span class="mso">favorite</span>Bold Heart</div><div class="bf-vocab-cat">Hope · Instant</div></div>
+        <div class="bf-tier-row"><strong>Minor</strong>: Gain 1 Hope.</div>
+        <div class="bf-tier-row"><strong>Major</strong>: Gain 2 Hope.</div>
+        <div class="bf-tier-row"><strong>Epic</strong>: Gain 3 Hope.</div>
+      </div>
+      <div class="bf-vocab-card" style="background:var(--ok-bg); border-color:var(--ok-bdr); border-left-color:var(--ok-text);">
+        <div class="bf-vocab-head" style="color:var(--ok-text);"><div class="bf-vocab-name"><span class="mso">casino</span>Lucky Stomach</div><div class="bf-vocab-cat">Reroll</div></div>
+        <div class="bf-tier-row"><strong>Minor</strong>: Reroll one of your own failed action rolls.</div>
+        <div class="bf-tier-row"><strong>Major</strong>: Reroll any one roll, even a success (yours or an ally's).</div>
+        <div class="bf-tier-row"><strong>Epic</strong>: Two such rerolls, splittable between rolls.</div>
+      </div>
+    </div>
+
+    <div class="ts-head">Banes</div>
+    <div class="bf-vocab-grid">
+      <div class="bf-vocab-card" style="background:var(--fear-bg); border-color:var(--fear-bdr); border-left-color:var(--fear);">
+        <div class="bf-vocab-head" style="color:var(--fear-text);"><div class="bf-vocab-name"><span class="mso">cloud</span>Clouded Mind</div><div class="bf-vocab-cat">Advantage</div></div>
+        <div class="bf-tier-row"><strong>Minor</strong>: Disadvantage on rolls with one named trait.</div>
+        <div class="bf-tier-row"><strong>Major</strong>: Disadvantage on rolls with two named traits.</div>
+        <div class="bf-tier-row"><strong>Epic</strong>: Disadvantage on all action rolls.</div>
+      </div>
+      <div class="bf-vocab-card" style="background:var(--fear-bg); border-color:var(--fear-bdr); border-left-color:var(--fear);">
+        <div class="bf-vocab-head" style="color:var(--fear-text);"><div class="bf-vocab-name"><span class="mso">trending_down</span>Dull Edge</div><div class="bf-vocab-cat">Roll Bonus</div></div>
+        <div class="bf-tier-row"><strong>Minor</strong>: −3 to one named trait's rolls.</div>
+        <div class="bf-tier-row"><strong>Major</strong>: −3 to two named traits' rolls.</div>
+        <div class="bf-tier-row"><strong>Epic</strong>: −3 to all action rolls.</div>
+      </div>
+      <div class="bf-vocab-card" style="background:var(--fear-bg); border-color:var(--fear-bdr); border-left-color:var(--fear);">
+        <div class="bf-vocab-head" style="color:var(--fear-text);"><div class="bf-vocab-name"><span class="mso">gpp_bad</span>Brittle</div><div class="bf-vocab-cat">Armor</div></div>
+        <div class="bf-tier-row"><strong>Minor</strong>: −1 Armor Slot.</div>
+        <div class="bf-tier-row"><strong>Major</strong>: −2 Armor Slots.</div>
+        <div class="bf-tier-row"><strong>Epic</strong>: −3 Armor Slots.</div>
+      </div>
+      <div class="bf-vocab-card" style="background:var(--fear-bg); border-color:var(--fear-bdr); border-left-color:var(--fear);">
+        <div class="bf-vocab-head" style="color:var(--fear-text);"><div class="bf-vocab-name"><span class="mso">visibility</span>Exposed</div><div class="bf-vocab-cat">Evasion</div></div>
+        <div class="bf-tier-row"><strong>Minor</strong>: −1 Evasion.</div>
+        <div class="bf-tier-row"><strong>Major</strong>: −2 Evasion.</div>
+        <div class="bf-tier-row"><strong>Epic</strong>: −3 Evasion.</div>
+      </div>
+      <div class="bf-vocab-card" style="background:var(--fear-bg); border-color:var(--fear-bdr); border-left-color:var(--fear);">
+        <div class="bf-vocab-head" style="color:var(--fear-text);"><div class="bf-vocab-name"><span class="mso">bolt</span>Jittery</div><div class="bf-vocab-cat">Stress · Instant</div></div>
+        <div class="bf-tier-row"><strong>Minor</strong>: Mark 1 Stress.</div>
+        <div class="bf-tier-row"><strong>Major</strong>: Mark 1d4 Stress.</div>
+        <div class="bf-tier-row"><strong>Epic</strong>: Mark 1d4+2 Stress.</div>
+      </div>
+      <div class="bf-vocab-card" style="background:var(--fear-bg); border-color:var(--fear-bdr); border-left-color:var(--fear);">
+        <div class="bf-vocab-head" style="color:var(--fear-text);"><div class="bf-vocab-name"><span class="mso">sick</span>Queasy</div><div class="bf-vocab-cat">HP · Instant</div></div>
+        <div class="bf-tier-row"><strong>Minor</strong>: Mark 1 HP.</div>
+        <div class="bf-tier-row"><strong>Major</strong>: Mark 1d4 HP.</div>
+        <div class="bf-tier-row"><strong>Epic</strong>: Mark 1d4+2 HP.</div>
+      </div>
+      <div class="bf-vocab-card" style="background:var(--fear-bg); border-color:var(--fear-bdr); border-left-color:var(--fear);">
+        <div class="bf-vocab-head" style="color:var(--fear-text);"><div class="bf-vocab-name"><span class="mso">heart_broken</span>Fading Resolve</div><div class="bf-vocab-cat">Hope · Instant</div></div>
+        <div class="bf-tier-row"><strong>Minor</strong>: Lose 1 Hope.</div>
+        <div class="bf-tier-row"><strong>Major</strong>: Lose 2 Hope.</div>
+        <div class="bf-tier-row"><strong>Epic</strong>: Lose 3 Hope, minimum 0.</div>
+      </div>
+      <div class="bf-vocab-card" style="background:var(--fear-bg); border-color:var(--fear-bdr); border-left-color:var(--fear);">
+        <div class="bf-vocab-head" style="color:var(--fear-text);"><div class="bf-vocab-name"><span class="mso">block</span>Jinxed</div><div class="bf-vocab-cat">Reroll</div></div>
+        <div class="bf-tier-row"><strong>Minor</strong>: GM may force a reroll on a successful action, taking the worse result.</div>
+        <div class="bf-tier-row"><strong>Major</strong>: GM may force a reroll with disadvantage on a successful action, taking the worse result.</div>
+        <div class="bf-tier-row"><strong>Epic</strong>: GM may force two rerolls with disadvantage on a successful action, taking the worst result.</div>
+      </div>
+    </div>
+    <div class="dmg-note" style="margin-bottom:1.25rem;">Rerolls from Lucky Stomach and Jinxed reroll both duality dice together, not just one.</div>
+
+    <div class="ts-head">Recipes</div>
+    <div style="margin-bottom:1.25rem;">
+      <div class="info-box">
+        <div class="info-box-icon"><span class="mso">menu_book</span></div>
+        <div class="info-box-text">Cooking a dish confers a +1 bonus on future rolls to cook that same dish again, but the party must name it first.</div>
+      </div>
+    </div>
+
+    <div class="ts-head">Barry's Bodega</div>
+    <div style="margin-bottom:1.25rem;">
+      <div class="info-box">
+        <div class="info-box-icon"><span class="mso">storefront</span></div>
+        <div class="info-box-text">Every town has an ingredient shop, always run by a Drakona named Barry, who somehow always beats the party to the next town. Everything in his stock is pre-identified.</div>
+      </div>
+    </div>
+    <div class="rest-card" style="margin-bottom:.75rem;">
+      <div class="rest-list">
+        <div><div class="rest-item-name">Past Ingredients</div><div class="rest-item-desc">Beast and Bloom ingredients from regions and adversaries the party has already encountered. Never the current region, a boss, or a legendary drop.</div></div>
+        <div><div class="rest-item-name">Town Exclusive</div><div class="rest-item-desc">One ingredient unique to this town, boons only, no banes. Tier matches the region's tier. Sold only here, unless stated otherwise.</div></div>
+      </div>
+    </div>
+    <div class="dmg-note" style="margin-bottom:1.25rem;">Price by tier: 1 Handful of gold (Minor) · 2 Handfuls (Major) · 3 Handfuls (Epic).</div>
+
+    <div style="margin-bottom:1.25rem;">
+      <div class="info-box">
+        <div class="info-box-icon"><span class="mso">redeem</span></div>
+        <div class="info-box-text">Barry always has one quest per town: bring back a specific combination of Bloom and Beast ingredients, and he'll cook them into a dish for free, with no roll and no rest-move choices spent. One-time per town.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ DEATH MOVES ══════════════════════════════════════════ -->
+  <div class="tab-panel" id="tab-death">
+    <div class="card-title">Death Moves</div>
+
+    <div style="margin-bottom:1.25rem;">
+      <div class="info-box">
+        <div class="info-box-icon"><span class="mso">monitor_heart</span></div>
+        <div class="info-box-text">When you mark your last Hit Point, you must make a death move; choose one of the three below.</div>
+      </div>
+    </div>
+
+    <div style="margin-bottom:1.25rem;">
+      <div class="ts-head">Choose a Death Move</div>
+      <div class="death-grid">
+        <div class="death-card death-blaze">
+          <div class="death-head"><span class="mso death-icon">local_fire_department</span><div class="death-name">Blaze of Glory</div></div>
+          <div class="death-text">Take one action, at the GM's discretion, which critically succeeds. Then your character crosses through the veil of death.</div>
+        </div>
+        <div class="death-card death-avoid">
+          <div class="death-head"><span class="mso death-icon">bedtime</span><div class="death-name">Avoid Death</div></div>
+          <div class="death-text">Drop unconscious while the situation worsens. You can't move, act, or be targeted. Wake when an ally clears 1+ HP or the party finishes a long rest. Roll your Hope Die: at or under your level, gain a scar.</div>
+        </div>
+        <div class="death-card death-risk">
+          <div class="death-head"><span class="mso death-icon">casino</span><div class="death-name">Risk It All</div></div>
+          <div class="death-text">Roll your Duality Dice. Hope higher: stay up and clear HP/Stress equal to the Hope Die, split however you like. Fear higher: cross through the veil. Critical success: clear all HP and Stress.</div>
+        </div>
+      </div>
+      <div class="dmg-note">If a death move ends in your character's death, build a new character at the party's current level before the next session.</div>
+    </div>
+
+    <div style="margin-bottom:1.25rem;">
+      <div class="ts-head">Scars</div>
+      <div class="info-box">
+        <div class="info-box-icon" style="background:var(--gm-bg); color:var(--gm-text);"><span class="mso">healing</span></div>
+        <div class="info-box-text">A scar from Avoid Death permanently crosses out one Hope slot; its narrative shape (a physical mark, a memory, a deep fear) is yours to decide. Scars can be healed only through a downtime project or a quest the GM deems fitting. Cross out your last Hope slot, and it's time to end that character's story.</div>
+      </div>
+    </div>
+
+    <div class="rest-footnote">Resurrection is possible, though long, difficult, and costly; the GM sets the steps. The Splendor domain also offers a Resurrection spell at level 10.</div>
+  </div>
+
+</div>
+
+<script>
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const t = btn.dataset.tab;
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + t).classList.add('active');
+      btn.scrollIntoView({ block: 'nearest', inline: 'nearest' });   // reveals a half-cropped tab on phones
+    });
+  });
+
+  // ── Search ────────────────────────────────────────────────────
+  // Typing filters every tab at once. The page is cut into "units" (a card, a note, a
+  // list row) that are shown or hidden whole. A unit matches when every word typed
+  // appears in its own text or in the section heading above it, so "boons" finds the
+  // cards under the Boons heading and "boons stress" narrows that to the stress boon.
+  // Typing the start of a tab's name ("death mo", "rest", "beast feast") shows that
+  // whole tab. Elsewhere tab names are ignored, so "armor" doesn't drag in the entire
+  // "Damage, Armor & Stress" tab.
+  (function () {
+    var wrap     = document.querySelector('.tabs-wrap');
+    var input    = document.getElementById('filter');
+    var clearBtn = document.getElementById('filter-clear');
+    var statusEl = document.getElementById('filter-status');
+    var emptyEl  = document.getElementById('empty-note');
+    if (!wrap || !input) return;
+
+    // Smallest chunks hidden or shown as a whole. The outermost match wins, so a grid of
+    // tiny cards that reads as one thing (.act-grid, .dmg-grid, .steps) is a single unit.
+    var UNIT_SEL = [
+      '.steps', '.axes', '.oc', '.crit-box', '.ep',
+      '.band-row', '.move-card', '.free-item', '.act-grid', '.react-text', '.react-chip', '.tag-box',
+      '.cond-card', '.dmg-grid', '.dmg-note', '.info-box', '.hl-card', '.hf-card',
+      '.rest-note', '.rest-card', '.rest-footnote',
+      '.bf-step-card', '.bf-vocab-card', '.death-card'
+    ].join(', ');
+    // Section headings sit beside their content, not around it.
+    var HEAD_SEL   = '.ts-head, .cond-sec-head';
+    var INLINE_SEL = 'span, b, i, em, strong, a, code, small, sub, sup, mark, u, br, wbr';
+    var CAN_HIGHLIGHT = typeof Highlight !== 'undefined' && window.CSS && CSS.highlights;
+
+    var slice = Array.prototype.slice;
+
+    // Text nodes under root, skipping Material Symbols icon names ("target", "air", "bolt"…)
+    // that are really glyphs, otherwise searching "air" would match every Evasion icon.
+    function textNodes(root) {
+      var out = [], walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n;
+      while ((n = walker.nextNode())) {
+        if (n.nodeValue.trim() && !(n.parentElement && n.parentElement.closest('.mso'))) out.push(n);
+      }
+      return out;
+    }
+    function textOf(root) {
+      return textNodes(root).map(function (n) { return n.nodeValue; }).join(' ').replace(/\s+/g, ' ').trim();
+    }
+
+    // Same length in, same length out, so match positions line up with the real text.
+    // Hyphens between letters count as spaces ("sous chef" finds Sous-Chef).
+    function norm(s) {
+      return s.toLowerCase()
+        .replace(/[‘’ʼ]/g, "'")
+        .replace(/[“”]/g, '"')
+        .replace(/(\w)[\-‐-―−](?=\w)/g, '$1 ');
+    }
+
+    // Letters and digits only: "Hope & Fear" -> "hopefear", so "hope fear" and "hope & fear" both reach it.
+    function nameKey(s) { return norm(s).replace(/[^a-z0-9]/g, ''); }
+
+    function parseTerms(raw) {
+      var seen = {}, terms = [];
+      norm(raw).split(/\s+/).forEach(function (t) {
+        t = t.replace(/'/g, '');                       // "barrys" finds Barry's
+        if (!t || seen[t]) return;
+        seen[t] = true;
+        var src = t.split('').map(function (c) { return c.replace(/[.*+?^${}()|[\]\\\/\-]/g, '\\$&'); }).join("'?");
+        terms.push({ test: new RegExp(src), find: new RegExp(src, 'g') });
+      });
+      return terms;
+    }
+
+    // ── Index the page once ──
+    var tabLabels  = {};
+    slice.call(document.querySelectorAll('.tab-btn')).forEach(function (b) { tabLabels[b.dataset.tab] = textOf(b); });
+
+    var panels = [], units = [], heads = [];
+    var containers = new Map();   // wrapper element -> units inside it
+    var headUnits  = new Map();   // heading element -> units it introduces
+    var headText   = new Map();
+
+    function governingHead(el, panelEl) {
+      for (var n = el; n && n !== panelEl; n = n.parentElement) {
+        for (var s = n.previousElementSibling; s; s = s.previousElementSibling) {
+          if (s.matches(HEAD_SEL)) return s;
+        }
+      }
+      return null;
+    }
+
+    slice.call(document.querySelectorAll('.tab-panel')).forEach(function (panelEl) {
+      var panel = {
+        el: panelEl,
+        title: panelEl.querySelector('.card-title'),
+        key: nameKey(tabLabels[panelEl.id.replace(/^tab-/, '')] || ''),
+        named: false,
+        units: [], heads: []
+      };
+
+      function addUnit(el) {
+        var head = governingHead(el, panelEl);
+        if (head && !headText.has(head)) headText.set(head, textOf(head));
+        var u = { el: el, panel: panel, show: true, text: textOf(el) };
+        u.hay = norm(u.text + ' ' + (head ? headText.get(head) : ''));
+        units.push(u);
+        panel.units.push(u);
+        for (var a = el.parentElement; a && a !== panelEl; a = a.parentElement) {
+          if (!containers.has(a)) containers.set(a, []);
+          containers.get(a).push(u);
+        }
+        if (head) {
+          if (!headUnits.has(head)) headUnits.set(head, []);
+          headUnits.get(head).push(u);
+        }
+      }
+
+      (function walk(parent) {
+        slice.call(parent.children).forEach(function (c) {
+          if (c === panel.title) return;
+          if (c.matches(HEAD_SEL)) { panel.heads.push(c); heads.push(c); return; }
+          if (c.matches(UNIT_SEL)) { addUnit(c); return; }
+          if (c.querySelector(':scope > :not(' + INLINE_SEL + ')')) { walk(c); return; }
+          if (textOf(c)) addUnit(c);   // a block this list doesn't know about stays searchable
+        });
+      })(panelEl);
+
+      panels.push(panel);
+    });
+
+    function anyShown(list) { return !!list && list.some(function (u) { return u.show; }); }
+
+    // ── Match highlighting (CSS Custom Highlight API; silently skipped where unsupported) ──
+    function paintHits(terms) {
+      if (!CAN_HIGHLIGHT) return;
+      CSS.highlights.delete('rq-hit');
+      if (!terms.length) return;
+      var hit = new Highlight(), any = false;
+      function scan(root) {
+        textNodes(root).forEach(function (node) {
+          var raw = node.nodeValue, low = norm(raw);
+          if (low.length !== raw.length) return;
+          terms.forEach(function (t) {
+            var m;
+            t.find.lastIndex = 0;
+            while ((m = t.find.exec(low))) {
+              if (!m[0].length) { t.find.lastIndex++; continue; }
+              var r = document.createRange();
+              r.setStart(node, m.index);
+              r.setEnd(node, m.index + m[0].length);
+              hit.add(r);
+              any = true;
+            }
+          });
+        });
+      }
+      panels.forEach(function (p) {
+        if (p.el.hidden) return;
+        if (p.title) scan(p.title);
+        p.heads.forEach(function (h) { if (!h.hidden) scan(h); });
+        p.units.forEach(function (u) { if (u.show) scan(u.el); });
+      });
+      if (any) CSS.highlights.set('rq-hit', hit);
+    }
+
+    // ── Filter ──
+    function apply() {
+      var terms = parseTerms(input.value);
+      var searching = terms.length > 0;
+      var queryKey = nameKey(input.value);
+      var shown = 0, tabsWithHits = 0;
+
+      panels.forEach(function (p) { p.named = queryKey.length >= 2 && p.key.indexOf(queryKey) === 0; });
+      units.forEach(function (u) {
+        u.show = !searching || u.panel.named || terms.every(function (t) { return t.test.test(u.hay); });
+        u.el.hidden = !u.show;
+        if (u.show) shown++;
+      });
+      // Wrappers and headings with nothing left under them disappear too.
+      containers.forEach(function (list, el) { el.hidden = searching && !anyShown(list); });
+      heads.forEach(function (h) { h.hidden = searching && !anyShown(headUnits.get(h)); });
+      panels.forEach(function (p) {
+        var has = anyShown(p.units);
+        p.el.hidden = searching && !has;
+        if (searching && has) tabsWithHits++;
+      });
+
+      wrap.classList.toggle('is-searching', searching);
+      emptyEl.hidden  = !(searching && shown === 0);
+      clearBtn.hidden = !input.value;
+      statusEl.hidden = !(searching && shown > 0);
+      if (!statusEl.hidden) {
+        statusEl.textContent = shown + (shown === 1 ? ' result' : ' results') +
+          ' in ' + tabsWithHits + (tabsWithHits === 1 ? ' tab' : ' tabs');
+      }
+      paintHits(searching ? terms : []);
+    }
+
+    input.addEventListener('input', apply);
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && input.value) { input.value = ''; apply(); }
+      else if (e.key === 'Enter') { input.blur(); }   // closes the phone keyboard so results are in view
+    });
+    clearBtn.addEventListener('click', function () { input.value = ''; apply(); input.focus(); });
+    window.addEventListener('pageshow', apply);
+    apply();
+  })();
+</script>
+
+</body></html>
